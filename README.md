@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-CABM780418MDFSRR02
+CABM780418MDFSRR02
